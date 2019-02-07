@@ -1,0 +1,1 @@
+React has component-based architecture and the components are meant to be reusable. We've gone ahead and created components for the input elements, such as: <input/>, <select />, <textArea/>, etc. You can further customize the components according to your requirements by passing more props.
